@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Người đã thành thai trước khi người để lại di sản chết đương nhiên có đầy đủ năng lực pháp luật dân sự ngay từ thời điểm được thành thai.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Năng lực pháp luật dân sự của cá nhân về nguyên tắc phát sinh từ khi người đó sinh ra và chấm dứt khi chết. Trường hợp người đã thành thai trước thời điểm mở thừa kế chỉ là một ngoại lệ kỹ thuật nhằm bảo lưu quyền hưởng di sản, với điều kiện người đó phải sinh ra và còn sống sau thời điểm mở thừa kế. Ngoại lệ này không có nghĩa thai nhi đã có đầy đủ mọi quyền và nghĩa vụ dân sự như một cá nhân đã sinh ra."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Hai bên có thể thỏa thuận rằng một bên tự nguyện từ bỏ hoặc bị hạn chế toàn bộ năng lực pháp luật dân sự của mình trong thời hạn nhất định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 18 BLDS 2015 xác định năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này hoặc luật khác có liên quan quy định khác. Vì đây là địa vị pháp lý do pháp luật ghi nhận, cá nhân không thể bằng thỏa thuận riêng tự tước bỏ toàn bộ khả năng có quyền, nghĩa vụ dân sự của mình. Mọi cam kết nhằm loại bỏ hoặc hạn chế năng lực pháp luật trái quy định bắt buộc đều không có hiệu lực."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Một người mắc bệnh tâm thần đương nhiên bị mất năng lực hành vi dân sự kể từ khi có chẩn đoán của cơ sở y tế.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức, làm chủ hành vi mới chỉ là căn cứ thực tế để xem xét. Theo Điều 22 BLDS 2015, người đó chỉ bị coi là mất năng lực hành vi dân sự khi có quyết định của Tòa án trên cơ sở kết luận giám định pháp y tâm thần và có yêu cầu của người, cơ quan hoặc tổ chức có quyền. Trước khi quyết định của Tòa án có hiệu lực, không thể tự động đồng nhất tình trạng bệnh lý với tình trạng pháp lý mất năng lực hành vi dân sự."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Tòa án có thể tuyên bố một người chưa thành niên là người có khó khăn trong nhận thức, làm chủ hành vi theo Điều 23 BLDS 2015.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 23 BLDS 2015 áp dụng đối với người thành niên do tình trạng thể chất hoặc tinh thần mà không đủ khả năng nhận thức, làm chủ hành vi nhưng chưa đến mức mất năng lực hành vi dân sự. Việc tuyên bố phải dựa trên kết luận giám định pháp y tâm thần và quyết định của Tòa án. Tòa án đồng thời xác định cụ thể quyền, nghĩa vụ của người giám hộ, vì mức độ hỗ trợ đối với từng người có thể khác nhau."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Chỉ cần một người nghiện ma túy thì Tòa án bắt buộc phải tuyên bố người đó bị hạn chế năng lực hành vi dân sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 24 BLDS 2015 đòi hỏi đồng thời có tình trạng nghiện ma túy hoặc chất kích thích khác và hậu quả dẫn đến phá tán tài sản của gia đình. Ngoài ra, phải có yêu cầu của người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan và phải có quyết định của Tòa án. Vì vậy, nghiện chất kích thích nhưng chưa có căn cứ về việc phá tán tài sản gia đình không tự động làm phát sinh tình trạng bị hạn chế năng lực hành vi dân sự."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Khi căn cứ tuyên bố mất, hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi không còn, tình trạng pháp lý đó tự động chấm dứt mà không cần quyết định của Tòa án.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Do tình trạng pháp lý ban đầu được xác lập bằng quyết định của Tòa án nên việc khôi phục cũng phải được Tòa án quyết định theo yêu cầu của chính người đó hoặc người, cơ quan, tổ chức có quyền. Tòa án xem xét căn cứ thực tế và tài liệu chuyên môn cần thiết trước khi hủy bỏ quyết định cũ. Chỉ sau khi quyết định hủy bỏ có hiệu lực, năng lực hành vi của cá nhân mới được xác định lại theo trạng thái bình thường tương ứng."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Người giám hộ chỉ có thể là cá nhân; pháp nhân không thể được cử hoặc chỉ định làm người giám hộ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 46 BLDS 2015 thừa nhận người giám hộ có thể là cá nhân hoặc pháp nhân nếu đáp ứng điều kiện luật định. Cơ chế này nhằm bảo đảm luôn có chủ thể đủ khả năng chăm sóc, bảo vệ quyền và lợi ích hợp pháp của người được giám hộ. Pháp nhân làm người giám hộ phải có năng lực pháp luật dân sự phù hợp và có điều kiện cần thiết để thực hiện việc giám hộ."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Mọi người chưa thành niên đều bắt buộc phải có người giám hộ riêng, kể cả khi cha mẹ vẫn có đầy đủ năng lực và điều kiện chăm sóc, giáo dục con.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người chưa thành niên chỉ thuộc diện được giám hộ trong các trường hợp như không còn cha mẹ, không xác định được cha mẹ, cha mẹ đều mất hoặc bị hạn chế năng lực hành vi, bị hạn chế quyền đối với con, hoặc không có điều kiện chăm sóc và có yêu cầu giám hộ. Khi cha mẹ còn đầy đủ năng lực và đang thực hiện bình thường quyền, nghĩa vụ đối với con, quan hệ cha mẹ - con đã bảo đảm việc đại diện, chăm sóc nên không đặt thêm chế độ giám hộ."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Một người được giám hộ có thể đồng thời có nhiều người giám hộ trong mọi trường hợp để tăng mức độ bảo vệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc của BLDS 2015 là mỗi người được giám hộ có một người giám hộ. Ngoại lệ được thừa nhận khi cha và mẹ cùng giám hộ cho con hoặc ông và bà cùng giám hộ cho cháu. Quy định hạn chế số lượng nhằm xác định rõ trách nhiệm, tránh tình trạng nhiều người cùng có thẩm quyền nhưng đùn đẩy hoặc mâu thuẫn trong việc chăm sóc, quản lý tài sản và đại diện."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Cá nhân đang bị truy cứu trách nhiệm hình sự vẫn luôn đủ điều kiện làm người giám hộ nếu có năng lực hành vi dân sự đầy đủ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ngoài năng lực hành vi dân sự đầy đủ, người giám hộ phải có tư cách đạo đức tốt, có điều kiện cần thiết và không thuộc các trường hợp bị loại trừ. Người đang bị truy cứu trách nhiệm hình sự hoặc đã bị kết án về một trong các tội cố ý xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người khác mà chưa được xóa án tích không đủ điều kiện. Người bị Tòa án hạn chế quyền đối với con chưa thành niên cũng không được làm người giám hộ."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Pháp nhân muốn làm người giám hộ chỉ cần có tư cách pháp nhân, không cần chứng minh năng lực pháp luật và điều kiện thực tế phù hợp với việc giám hộ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 50 BLDS 2015 yêu cầu pháp nhân phải có năng lực pháp luật dân sự phù hợp với việc giám hộ và có các điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ. Điều kiện thực tế có thể liên quan đến nhân sự, tài chính, cơ sở chăm sóc, khả năng quản lý và giám sát người được giám hộ. Có tư cách pháp nhân nhưng hoạt động, nguồn lực không phù hợp thì chưa đủ để nhận nhiệm vụ giám hộ."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Khi người chưa thành niên không còn cha mẹ hoặc cha mẹ không đủ điều kiện giám hộ, ông bà luôn được ưu tiên trước anh, chị ruột đã thành niên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo thứ tự người giám hộ đương nhiên tại Điều 52 BLDS 2015, anh ruột là anh cả hoặc chị ruột là chị cả có đủ điều kiện được ưu tiên; nếu người này không đủ điều kiện thì người anh hoặc chị tiếp theo đủ điều kiện làm giám hộ. Chỉ khi không có anh, chị đủ điều kiện thì ông nội, bà nội, ông ngoại, bà ngoại mới là người giám hộ hoặc thỏa thuận cử một hay một số người làm giám hộ. Sau đó mới xét đến bác, chú, cậu, cô, dì."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Đối với người đã thành niên bị mất năng lực hành vi dân sự, cha mẹ luôn là người giám hộ đương nhiên đầu tiên, không phụ thuộc người đó đã có vợ hoặc chồng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 53 BLDS 2015 xác định vợ hoặc chồng là người giám hộ đương nhiên của người mất năng lực hành vi dân sự nếu đủ điều kiện. Nếu người vợ hoặc chồng không đủ điều kiện thì con cả đã thành niên đủ điều kiện được ưu tiên, tiếp đến là người con thành niên khác. Cha, mẹ chỉ trở thành người giám hộ đương nhiên khi không có vợ, chồng, con đủ điều kiện theo thứ tự luật định."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Người có năng lực hành vi dân sự đầy đủ có thể lựa chọn trước người giám hộ cho mình bằng một thỏa thuận miệng với người được lựa chọn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "BLDS 2015 cho phép người có năng lực hành vi dân sự đầy đủ lựa chọn trước người giám hộ khi sau này rơi vào tình trạng cần được giám hộ. Tuy nhiên, việc lựa chọn phải được lập thành văn bản có công chứng hoặc chứng thực và người được lựa chọn phải đồng ý. Thỏa thuận miệng không đáp ứng yêu cầu hình thức nên không đủ căn cứ pháp lý để xác định người giám hộ theo lựa chọn."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Khi cử hoặc chỉ định người giám hộ cho người chưa thành niên từ đủ sáu tuổi trở lên, cơ quan có thẩm quyền phải xem xét nguyện vọng của người này.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy định này thể hiện sự tôn trọng mức độ nhận thức và lợi ích tinh thần của người chưa thành niên. Ý kiến của người từ đủ sáu tuổi không phải là căn cứ duy nhất quyết định ai làm người giám hộ, nhưng phải được xem xét cùng với điều kiện của người dự kiến làm giám hộ và lợi ích tốt nhất của người được giám hộ. Bỏ qua hoàn toàn nguyện vọng của họ là không phù hợp với BLDS 2015."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Người giám sát việc giám hộ chỉ có thể do Tòa án chỉ định, người thân thích không được thỏa thuận lựa chọn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người thân thích của người được giám hộ có thể thỏa thuận cử một cá nhân hoặc pháp nhân làm người giám sát việc giám hộ. Nếu không có người thân thích hoặc họ không cử được người giám sát, Ủy ban nhân dân cấp xã nơi cư trú của người được giám hộ thực hiện việc cử. Trong một số trường hợp có tranh chấp, Tòa án có thể quyết định người giám sát theo thủ tục luật định."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Người giám sát việc giám hộ không cần có năng lực hành vi dân sự đầy đủ vì họ không trực tiếp đại diện cho người được giám hộ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nếu là cá nhân, người giám sát phải có năng lực hành vi dân sự đầy đủ; nếu là pháp nhân thì phải có năng lực pháp luật dân sự phù hợp và điều kiện cần thiết. Người giám sát có quyền theo dõi, kiểm tra người giám hộ, xem xét các giao dịch quan trọng và yêu cầu thay đổi hoặc chấm dứt việc giám hộ khi cần. Vì quyền hạn này ảnh hưởng trực tiếp đến quyền, tài sản của người được giám hộ nên chủ thể giám sát phải có năng lực pháp lý đầy đủ."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Đối với người được giám hộ chưa đủ mười lăm tuổi, người giám hộ chỉ có nghĩa vụ quản lý tài sản, không có nghĩa vụ chăm sóc và giáo dục.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 55 BLDS 2015 đặt ra nhiều nhóm nghĩa vụ: chăm sóc, giáo dục; đại diện trong giao dịch dân sự; quản lý tài sản; bảo vệ quyền và lợi ích hợp pháp của người được giám hộ. Chăm sóc và giáo dục là nghĩa vụ trung tâm vì người chưa đủ mười lăm tuổi đang trong giai đoạn phát triển thể chất, tinh thần và nhân cách. Việc giám hộ không thể bị thu hẹp thành hoạt động quản lý tiền hoặc tài sản."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Người giám hộ của người mất năng lực hành vi dân sự không phải quan tâm đến việc điều trị bệnh cho người được giám hộ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đối với người mất năng lực hành vi dân sự, người giám hộ có nghĩa vụ chăm sóc và bảo đảm việc điều trị bệnh. Đồng thời, họ đại diện trong giao dịch, quản lý tài sản và bảo vệ quyền, lợi ích hợp pháp của người được giám hộ. Nghĩa vụ điều trị phản ánh mục tiêu nhân đạo của chế định giám hộ, không chỉ bảo toàn tài sản mà còn bảo vệ sức khỏe và đời sống của người được giám hộ."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Người giám hộ phải quản lý tài sản của người được giám hộ cẩn trọng như tài sản của chính mình và chỉ được sử dụng tài sản đó vì lợi ích của người được giám hộ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 59 BLDS 2015 yêu cầu người giám hộ bảo quản, giữ gìn tài sản và thực hiện giao dịch liên quan đến tài sản vì lợi ích của người được giám hộ. Tiêu chuẩn quản lý như tài sản của mình đòi hỏi sự trung thực, thận trọng và tránh lãng phí. Người giám hộ không phải chủ sở hữu nên không được sử dụng tài sản nhằm phục vụ lợi ích riêng hoặc lợi ích của người thứ ba."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Người giám hộ được tự mình bán, cho thuê, cầm cố hoặc thế chấp mọi tài sản có giá trị lớn của người được giám hộ mà không cần sự đồng ý của người giám sát.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các giao dịch đối với tài sản có giá trị lớn của người được giám hộ phải có sự đồng ý của người giám sát việc giám hộ. Cơ chế đồng ý nhằm ngăn ngừa lạm quyền, bảo đảm giao dịch thực sự cần thiết và có lợi cho người được giám hộ. Dù có sự đồng ý, người giám hộ vẫn phải chứng minh việc định đoạt phù hợp với lợi ích của người được giám hộ và tuân thủ các điều kiện khác của pháp luật."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Người giám hộ có thể tặng cho tài sản của người được giám hộ nếu cho rằng việc tặng cho giúp duy trì quan hệ tình cảm với người nhận.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "BLDS 2015 không cho phép người giám hộ đem tài sản của người được giám hộ tặng cho người khác. Tặng cho làm giảm khối tài sản mà không nhận lại lợi ích tương xứng, dễ xâm hại quyền lợi của người được giám hộ. Lý do tình cảm hoặc mong muốn cá nhân của người giám hộ không thể thay thế nguyên tắc quản lý tài sản vì lợi ích của chủ sở hữu là người được giám hộ."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Mọi giao dịch về tài sản giữa người giám hộ và người được giám hộ đều có hiệu lực nếu hai bên cùng đồng ý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giao dịch giữa người giám hộ và người được giám hộ có nguy cơ xung đột lợi ích nên về nguyên tắc bị coi là vô hiệu. Ngoại lệ chỉ được chấp nhận khi giao dịch được thực hiện vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát việc giám hộ. Sự đồng ý hình thức của người được giám hộ, nhất là người không đủ khả năng nhận thức hoặc chưa thành niên, không tự mình làm giao dịch có hiệu lực."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Người giám hộ phải tự chịu toàn bộ chi phí hợp lý phát sinh từ việc quản lý tài sản của người được giám hộ và không được thanh toán từ tài sản được quản lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người giám hộ được thanh toán các chi phí hợp lý, cần thiết cho việc quản lý tài sản của người được giám hộ. Chi phí phải có mục đích chính đáng, tương xứng và hướng tới bảo quản, khai thác hoặc duy trì tài sản vì lợi ích của người được giám hộ. Người giám hộ không được lợi dụng quy định này để hợp thức hóa chi tiêu cá nhân hoặc khoản chi không liên quan."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Người giám hộ chỉ có thể bị thay đổi khi họ chết; việc vi phạm nghiêm trọng nghĩa vụ giám hộ không phải là căn cứ thay đổi.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 60 BLDS 2015 quy định nhiều căn cứ thay đổi người giám hộ, gồm không còn đủ điều kiện; chết hoặc bị Tòa án tuyên bố mất, hạn chế năng lực hay có khó khăn trong nhận thức; vi phạm nghiêm trọng nghĩa vụ; hoặc đề nghị được thay đổi và có người khác nhận làm giám hộ. Mục tiêu là bảo vệ liên tục và hiệu quả quyền lợi của người được giám hộ, không đợi đến khi người giám hộ chết mới xử lý."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Sau khi có người giám hộ mới, việc chuyển giao giám hộ có thể thực hiện bất kỳ lúc nào, không có yêu cầu về thời hạn hoặc lập biên bản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc chuyển giao phải được thực hiện trong thời hạn mười lăm ngày kể từ ngày có người giám hộ mới. Các bên phải lập thành văn bản, ghi rõ tình trạng tài sản, quyền, nghĩa vụ và các vấn đề liên quan, có sự chứng kiến của người giám sát việc giám hộ. Quy định về thời hạn và văn bản giúp tránh khoảng trống bảo vệ, thất thoát tài sản và tranh chấp trách nhiệm."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Việc giám hộ chấm dứt thì mọi nghĩa vụ bàn giao tài sản, quyền và nghĩa vụ của người giám hộ cũng đương nhiên bị xóa bỏ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giám hộ có thể chấm dứt khi người được giám hộ có năng lực hành vi đầy đủ, chết, được nhận làm con nuôi hoặc cha mẹ đã có đủ điều kiện thực hiện quyền, nghĩa vụ. Tuy nhiên, người giám hộ vẫn phải thanh toán, bàn giao tài sản và chuyển giao các quyền, nghĩa vụ phát sinh trong thời hạn luật định. Trường hợp người được giám hộ chết, việc thanh toán với người thừa kế hoặc người quản lý di sản được thực hiện trong thời hạn ba tháng, trừ trường hợp luật có quy định khác."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Tòa án có thể tuyên bố một người mất tích ngay khi người đó vắng mặt sáu tháng và gia đình không biết địa chỉ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 68 BLDS 2015 yêu cầu người đó biệt tích hai năm liền trở lên và dù đã áp dụng đầy đủ biện pháp thông báo, tìm kiếm theo pháp luật tố tụng dân sự vẫn không có tin tức xác thực về việc còn sống hay đã chết. Tòa án chỉ ra quyết định theo yêu cầu của người có quyền, lợi ích liên quan. Việc vắng mặt sáu tháng chưa đáp ứng thời hạn và thủ tục bắt buộc."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Nếu không xác định được ngày có tin tức cuối cùng về người biệt tích thì thời hạn hai năm luôn được tính từ đúng ngày đầu tiên của tháng có tin tức cuối cùng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi không xác định được ngày có tin tức cuối cùng, thời hạn được tính từ ngày đầu tiên của tháng tiếp theo tháng có tin tức cuối cùng. Nếu không xác định được cả ngày và tháng thì tính từ ngày đầu tiên của năm tiếp theo năm có tin tức cuối cùng. Cách tính này bảo đảm thời hạn biệt tích được xác định khách quan và không bị rút ngắn bất lợi cho người vắng mặt."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Vợ hoặc chồng của người đã bị Tòa án tuyên bố mất tích có thể yêu cầu Tòa án giải quyết ly hôn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyết định tuyên bố mất tích không tự động chấm dứt hôn nhân, nhưng là căn cứ để người còn lại yêu cầu ly hôn. Tòa án phải giải quyết bằng một quyết định hoặc bản án riêng theo pháp luật hôn nhân và gia đình. Vì vậy, cần phân biệt hậu quả của tuyên bố mất tích với hậu quả của quyết định cho ly hôn."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Người quản lý tài sản của người bị tuyên bố mất tích trở thành chủ sở hữu tài sản đó và được tự do bán, tặng cho theo ý mình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người quản lý chỉ thực hiện việc bảo quản, quản lý và giao dịch trong phạm vi cần thiết theo Điều 65 đến Điều 67 BLDS 2015. Quyền sở hữu vẫn thuộc người bị tuyên bố mất tích; người quản lý không được chiếm đoạt, tặng cho hoặc định đoạt tùy tiện. Việc bán hoặc xử lý tài sản chỉ được thực hiện khi có căn cứ, đúng thẩm quyền và nhằm bảo vệ quyền lợi của người mất tích cùng những người liên quan."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Khi người bị tuyên bố mất tích trở về, họ có quyền nhận lại tài sản do người quản lý chuyển giao sau khi thanh toán chi phí quản lý hợp lý.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khi quyết định tuyên bố mất tích bị hủy bỏ, tư cách chủ thể bình thường của người trở về được khôi phục. Người quản lý phải giao lại tài sản và báo cáo việc quản lý; người trở về có nghĩa vụ thanh toán các chi phí quản lý hợp lý. Cơ chế này đồng thời bảo vệ quyền sở hữu của người mất tích và quyền được hoàn trả chi phí chính đáng của người đã bảo quản tài sản."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Nếu người bị tuyên bố mất tích trở về thì quyết định ly hôn đã có hiệu lực giữa vợ chồng họ tự động bị hủy.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyết định cho ly hôn đã có hiệu lực pháp luật vẫn được giữ nguyên dù người bị tuyên bố mất tích trở về hoặc có tin tức xác thực là còn sống. Việc hủy quyết định tuyên bố mất tích chỉ khôi phục địa vị dân sự của người đó, không làm sống lại quan hệ hôn nhân đã chấm dứt bằng quyết định có hiệu lực. Muốn xác lập lại quan hệ vợ chồng, hai bên phải thực hiện thủ tục kết hôn mới nếu đủ điều kiện."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Người đã bị tuyên bố mất tích có thể bị tuyên bố là đã chết nếu sau ba năm kể từ ngày quyết định tuyên bố mất tích có hiệu lực vẫn không có tin tức xác thực là còn sống.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là một trong các trường hợp tại Điều 71 BLDS 2015. Thời hạn ba năm được tính từ ngày quyết định tuyên bố mất tích có hiệu lực, không phải từ ngày người đó bắt đầu vắng mặt. Tòa án vẫn phải ra quyết định tuyên bố chết theo yêu cầu của người có quyền, lợi ích liên quan; tình trạng chết không tự phát sinh chỉ vì hết thời hạn."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Trong trường hợp biệt tích thông thường, không qua thủ tục tuyên bố mất tích trước đó, chỉ cần ba năm không có tin tức là có thể yêu cầu tuyên bố chết.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đối với trường hợp biệt tích không rõ lý do và chưa bị tuyên bố mất tích, thời hạn là năm năm liền trở lên kể từ ngày biết được tin tức cuối cùng về người đó. Cách tính ngày, tháng, năm cuối cùng được áp dụng tương tự quy định về tuyên bố mất tích. Thời hạn ba năm chỉ gắn với trường hợp người đó đã có quyết định tuyên bố mất tích có hiệu lực."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Người biệt tích trong chiến tranh có thể bị tuyên bố chết ngay khi chiến tranh kết thúc.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 71 BLDS 2015 yêu cầu sau năm năm kể từ ngày chiến tranh kết thúc mà vẫn không có tin tức xác thực là còn sống, trừ trường hợp pháp luật có quy định khác. Thời hạn dài này phản ánh khả năng thông tin bị gián đoạn và khó xác minh trong hoàn cảnh chiến tranh. Tòa án chỉ quyết định sau khi có yêu cầu và thực hiện thủ tục thông báo, tìm kiếm cần thiết."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Người bị mất tích trong tai nạn hoặc thảm họa, thiên tai có thể được tuyên bố chết sau hai năm kể từ ngày sự kiện đó chấm dứt mà vẫn không có tin tức xác thực là còn sống, trừ trường hợp luật quy định khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "BLDS 2015 đặt thời hạn hai năm vì tai nạn, thảm họa hoặc thiên tai tạo ra nguy cơ tử vong cao và có thời điểm kết thúc tương đối xác định. Tuy nhiên, việc hết thời hạn không tự động làm người đó bị coi là chết; cần có yêu cầu và quyết định của Tòa án. Ngày chết cụ thể do Tòa án xác định trên cơ sở hoàn cảnh và chứng cứ của vụ việc."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Quyết định tuyên bố một người là đã chết chỉ làm chấm dứt quyền nhân thân, còn quan hệ tài sản và thừa kế vẫn bị đình chỉ cho đến khi tìm thấy thi thể.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi quyết định tuyên bố chết có hiệu lực, quan hệ hôn nhân, gia đình và quan hệ tài sản được giải quyết như đối với người đã chết. Tài sản trở thành di sản và được xử lý theo pháp luật thừa kế; các quyền, nghĩa vụ gắn liền với nhân thân chấm dứt. Việc tìm thấy thi thể không phải điều kiện để phát sinh các hậu quả này vì quyết định của Tòa án đã tạo ra căn cứ pháp lý."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Khi người bị tuyên bố là đã chết trở về, mọi quan hệ hôn nhân trước đó đều đương nhiên được khôi phục, kể cả khi người vợ hoặc chồng đã kết hôn với người khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nếu vợ hoặc chồng của người bị tuyên bố chết đã kết hôn hợp pháp với người khác thì quan hệ hôn nhân mới vẫn có hiệu lực. Nếu trước đó Tòa án đã cho ly hôn thì quyết định ly hôn cũng tiếp tục có hiệu lực. Chỉ trong trường hợp không có các sự kiện làm chấm dứt hoặc thay thế quan hệ hôn nhân theo luật thì việc khôi phục mới được xem xét."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Người thừa kế biết người bị tuyên bố chết vẫn còn sống nhưng cố ý che giấu thì khi người đó trở về chỉ phải trả lại phần tài sản còn lại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người nhận di sản ngay tình về nguyên tắc hoàn trả tài sản hoặc giá trị còn lại. Ngược lại, người biết người bị tuyên bố chết vẫn còn sống mà cố ý che giấu để hưởng thừa kế phải hoàn trả toàn bộ tài sản đã nhận, kể cả hoa lợi, lợi tức; nếu gây thiệt hại còn phải bồi thường. Quy định này nhằm ngăn chặn hành vi trục lợi từ một quyết định tư pháp dựa trên thông tin bị che giấu."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Hộ tịch của cá nhân chỉ bao gồm việc đăng ký khai sinh và khai tử.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo phần trình bày của giáo trình, hộ tịch bao gồm nhiều sự kiện xác định tình trạng nhân thân như khai sinh, kết hôn, giám hộ, nhận cha mẹ con, thay đổi hoặc cải chính hộ tịch, xác định lại dân tộc, khai tử và các nội dung liên quan khác. Dữ liệu hộ tịch giúp cá biệt hóa cá nhân và là căn cứ chứng minh tình trạng pháp lý trong các quan hệ dân sự. Vì vậy, không thể thu hẹp hộ tịch vào hai sự kiện sinh và chết."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Việc đăng ký kết hôn hoặc nhận cha, mẹ, con có thể được ủy quyền hoàn toàn cho người khác thực hiện thay.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giáo trình nêu riêng các việc kết hôn và nhận cha, mẹ, con đòi hỏi các bên phải trực tiếp thực hiện tại cơ quan đăng ký hộ tịch. Đây là những sự kiện nhân thân gắn chặt với ý chí và thân phận của chính người yêu cầu nên không thể chuyển giao toàn bộ bằng ủy quyền. Đối với một số việc hộ tịch khác hoặc yêu cầu cấp bản sao trích lục, việc ủy quyền có thể được pháp luật cho phép."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Nơi cư trú của cá nhân chỉ được xác định theo nơi đăng ký thường trú; nơi người đó thực tế đang sinh sống không bao giờ được dùng làm căn cứ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 40 BLDS 2015 xác định nơi cư trú là nơi người đó thường xuyên sinh sống. Khi không xác định được nơi thường xuyên sinh sống thì nơi cư trú là nơi người đó đang sinh sống. Quy tắc này bảo đảm vẫn xác định được địa điểm thực hiện quyền, nghĩa vụ và thẩm quyền giải quyết vụ việc ngay cả khi thông tin đăng ký cư trú không phản ánh đầy đủ tình trạng thực tế."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Người chưa thành niên tuyệt đối không thể có nơi cư trú khác với nơi cư trú của cha, mẹ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nơi cư trú của người chưa thành niên về nguyên tắc là nơi cư trú của cha, mẹ hoặc của người cha hay mẹ mà họ thường xuyên chung sống. Tuy nhiên, người chưa thành niên có thể có nơi cư trú khác nếu được cha, mẹ đồng ý hoặc pháp luật có quy định. Do đó, đây là quy tắc mặc định nhằm bảo vệ trẻ em chứ không phải một giới hạn tuyệt đối."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Người được giám hộ luôn phải cư trú cùng người giám hộ và không thể có nơi cư trú khác trong bất kỳ trường hợp nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 42 BLDS 2015 quy định nơi cư trú của người được giám hộ là nơi cư trú của người giám hộ. Tuy nhiên, người được giám hộ có thể có nơi cư trú khác nếu được người giám hộ đồng ý hoặc pháp luật có quy định. Ngoại lệ này cho phép đáp ứng nhu cầu học tập, điều trị, chăm sóc hoặc hoàn cảnh thực tế mà vẫn duy trì trách nhiệm giám hộ."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Vợ và chồng bắt buộc phải có cùng một nơi cư trú; mọi thỏa thuận cư trú khác nhau đều vô hiệu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nơi cư trú của vợ chồng là nơi họ thường xuyên chung sống, nhưng BLDS 2015 cho phép vợ chồng thỏa thuận có nơi cư trú khác. Quy định tôn trọng quyền tự do lựa chọn nơi ở và hoàn cảnh nghề nghiệp, học tập của mỗi người. Việc cư trú khác nhau không tự động làm thay đổi tình trạng hôn nhân hoặc quyền, nghĩa vụ giữa vợ chồng."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Quy định nơi cư trú của quân nhân tại đơn vị đóng quân và của người làm nghề lưu động tại nơi đăng ký phương tiện là quy tắc tuyệt đối, kể cả khi họ đã có nơi cư trú khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đối với quân nhân đang thực hiện nghĩa vụ, nơi cư trú thường là nơi đơn vị đóng quân; đối với người làm nghề lưu động trên tàu, thuyền hoặc phương tiện khác, nơi cư trú thường gắn với nơi đăng ký phương tiện. Tuy nhiên, các quy tắc đặc biệt này chỉ áp dụng khi họ không có nơi cư trú khác theo quy định. Nếu đã xác lập được nơi cư trú khác, không thể máy móc lấy đơn vị hoặc nơi đăng ký phương tiện làm căn cứ duy nhất."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Năng lực pháp luật dân sự và năng lực hành vi dân sự của pháp nhân về nguyên tắc phát sinh cùng thời điểm pháp nhân được thành lập hoặc được đăng ký theo luật và cùng chấm dứt khi pháp nhân chấm dứt.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với cá nhân có năng lực hành vi hình thành dần theo độ tuổi, pháp nhân hoạt động thông qua cơ cấu tổ chức và người đại diện nên hai mặt năng lực chủ thể về cơ bản xuất hiện đồng thời. Điều 86 BLDS 2015 gắn thời điểm phát sinh năng lực pháp luật với việc được cơ quan có thẩm quyền thành lập, cho phép thành lập hoặc ghi vào sổ đăng ký. Khi pháp nhân chấm dứt tồn tại, khả năng tự mình tham gia quan hệ pháp luật cũng chấm dứt."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Mỗi pháp nhân chỉ được có duy nhất một người đại diện theo pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "BLDS 2015 cho phép pháp nhân có một hoặc nhiều người đại diện theo pháp luật. Số lượng, chức danh và phạm vi đại diện được xác định theo điều lệ, quyết định thành lập hoặc quy định của pháp luật. Khi có nhiều người đại diện, việc phân định thẩm quyền rõ ràng là cần thiết để tránh giao dịch chồng chéo và xác định đúng trách nhiệm của pháp nhân."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Nếu điều lệ, quyết định thành lập và pháp luật không quy định cụ thể phạm vi đại diện của người đại diện theo pháp luật của pháp nhân thì người đó hoàn toàn không được xác lập giao dịch nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong trường hợp không xác định cụ thể phạm vi đại diện, người đại diện theo pháp luật có quyền xác lập, thực hiện mọi giao dịch vì lợi ích của pháp nhân, trừ trường hợp pháp luật có quy định khác. Quy tắc này bảo đảm hoạt động của pháp nhân không bị đình trệ do thiếu mô tả chi tiết về thẩm quyền. Tuy nhiên, người đại diện vẫn phải trung thực, cẩn trọng và hành động vì lợi ích của pháp nhân."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Hành vi của thành viên pháp nhân khi thực hiện công việc được pháp nhân giao được coi là hành vi của chính thành viên, nên pháp nhân không phải chịu trách nhiệm đối với thiệt hại phát sinh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi thành viên thực hiện nhiệm vụ, công việc do pháp nhân giao trong phạm vi chức năng, hành vi đó được xem là hành vi của pháp nhân. Pháp nhân phải chịu trách nhiệm dân sự, bao gồm trách nhiệm bồi thường thiệt hại ngoài hợp đồng nếu người của pháp nhân gây thiệt hại trong khi thực hiện nhiệm vụ. Sau đó, việc hoàn trả nội bộ giữa pháp nhân và người có lỗi được giải quyết theo căn cứ pháp luật hoặc thỏa thuận phù hợp."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Pháp nhân luôn phải chịu trách nhiệm thay cho mọi nghĩa vụ dân sự riêng của thành viên và thành viên luôn phải dùng tài sản riêng để trả mọi khoản nợ của pháp nhân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc độc lập tài sản dẫn đến sự tách biệt trách nhiệm giữa pháp nhân và thành viên. Pháp nhân chịu trách nhiệm bằng tài sản của mình đối với nghĩa vụ do pháp nhân xác lập; pháp nhân không chịu trách nhiệm thay cho nghĩa vụ riêng của thành viên và thành viên không chịu trách nhiệm thay cho pháp nhân, trừ trường hợp luật hoặc thỏa thuận hợp pháp quy định khác. Không được đồng nhất tài sản của pháp nhân với tài sản cá nhân của thành viên."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Pháp nhân thương mại là pháp nhân có mục tiêu chính tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 75 BLDS 2015 sử dụng đồng thời hai dấu hiệu: mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được phân chia cho các thành viên. Doanh nghiệp và các tổ chức kinh tế khác có tư cách pháp nhân thường thuộc nhóm này. Việc có phát sinh thu nhập đơn lẻ chưa đủ; cần xem mục tiêu hoạt động và cơ chế phân phối lợi ích."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Một pháp nhân phi thương mại hễ có hoạt động tạo ra doanh thu thì tự động chuyển thành pháp nhân thương mại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Pháp nhân phi thương mại được xác định bởi mục tiêu chính không phải tìm kiếm lợi nhuận và nếu có lợi nhuận thì lợi nhuận không được phân chia cho các thành viên. Tổ chức này vẫn có thể thực hiện hoạt động tạo nguồn thu phù hợp để phục vụ mục đích xã hội, nghề nghiệp, từ thiện, giáo dục hoặc mục tiêu đã được thành lập. Doanh thu không phải tiêu chí duy nhất làm thay đổi loại pháp nhân."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Tên của pháp nhân có thể chỉ được viết bằng tiếng nước ngoài và trùng hoàn toàn với tên pháp nhân khác nếu hai pháp nhân hoạt động ở lĩnh vực khác nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tên pháp nhân phải được thể hiện bằng tiếng Việt, phản ánh loại hình tổ chức và có khả năng phân biệt với pháp nhân khác. Pháp nhân không được sử dụng tên gây nhầm lẫn hoặc xâm phạm tên, danh dự, uy tín của chủ thể khác. Tên giao dịch bằng tiếng nước ngoài có thể được sử dụng theo quy định, nhưng không thay thế yêu cầu về tên chính và tính phân biệt."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Pháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam, không phụ thuộc việc thành viên hoặc nguồn vốn có yếu tố nước ngoài.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 80 BLDS 2015 xác định quốc tịch của pháp nhân theo pháp luật của quốc gia nơi pháp nhân được thành lập. Vì vậy, một pháp nhân thành lập theo pháp luật Việt Nam có quốc tịch Việt Nam dù có nhà đầu tư nước ngoài hoặc vốn nước ngoài. Quốc tịch pháp nhân là căn cứ quan trọng để xác định pháp luật áp dụng trong quan hệ dân sự có yếu tố nước ngoài."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Chi nhánh và văn phòng đại diện của pháp nhân đều là pháp nhân độc lập, có tài sản và trách nhiệm hoàn toàn tách biệt với pháp nhân mẹ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 84 BLDS 2015 xác định chi nhánh và văn phòng đại diện là đơn vị phụ thuộc, không phải pháp nhân. Các đơn vị này thực hiện nhiệm vụ trong phạm vi pháp nhân giao và hoạt động nhân danh pháp nhân. Vì không có tư cách pháp nhân độc lập nên trách nhiệm cuối cùng đối với nghĩa vụ phát sinh từ hoạt động hợp pháp của chúng thuộc về pháp nhân."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Chi nhánh và văn phòng đại diện có chức năng hoàn toàn giống nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chi nhánh có thể thực hiện toàn bộ hoặc một phần chức năng của pháp nhân, kể cả chức năng đại diện theo ủy quyền. Văn phòng đại diện chủ yếu thực hiện nhiệm vụ đại diện, bảo vệ lợi ích của pháp nhân và không mặc nhiên thực hiện hoạt động kinh doanh như chi nhánh. Phạm vi cụ thể vẫn phải căn cứ quyết định thành lập, điều lệ và pháp luật chuyên ngành."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Pháp nhân không phải chịu trách nhiệm về nghĩa vụ dân sự do chi nhánh hoặc văn phòng đại diện xác lập trong phạm vi nhiệm vụ được giao.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Vì chi nhánh và văn phòng đại diện là đơn vị phụ thuộc, hoạt động của chúng trong phạm vi được giao là hoạt động của pháp nhân. Pháp nhân phải thực hiện quyền, nghĩa vụ và chịu trách nhiệm dân sự phát sinh từ hoạt động đó. Nếu người đứng đầu vượt quá phạm vi đại diện, hậu quả được xem xét theo quy định về đại diện, nhưng không thể mặc nhiên coi đơn vị phụ thuộc là chủ thể chịu trách nhiệm độc lập."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Điều lệ pháp nhân chỉ cần ghi tên và trụ sở, không cần quy định cơ cấu tổ chức, người đại diện, quyền nghĩa vụ của thành viên hoặc điều kiện tổ chức lại và chấm dứt.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 77 BLDS 2015 yêu cầu điều lệ thể hiện nhiều nội dung nền tảng như tên, mục đích, trụ sở, vốn, người đại diện theo pháp luật, cơ cấu tổ chức, quyền và nghĩa vụ của thành viên, nguyên tắc ra quyết định, thể thức sửa đổi và điều kiện hợp nhất, sáp nhập, chia, tách, chuyển đổi, giải thể. Điều lệ là cơ sở tổ chức và phân định thẩm quyền nội bộ, không chỉ là giấy tờ nhận diện."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Pháp nhân chỉ có thể được thành lập theo quyết định của cơ quan nhà nước; cá nhân hoặc pháp nhân tư không thể chủ động sáng lập pháp nhân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 82 BLDS 2015 thừa nhận pháp nhân có thể được thành lập theo sáng kiến của cá nhân, pháp nhân hoặc theo quyết định của cơ quan nhà nước có thẩm quyền. Trường hợp thành lập theo sáng kiến tư, các sáng lập viên phải tuân thủ điều kiện, trình tự đăng ký và pháp luật chuyên ngành. Trường hợp thành lập theo quyết định công quyền thường áp dụng cho cơ quan, đơn vị hoặc tổ chức có chức năng đặc thù."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Pháp nhân có thể giải thể và phân chia tài sản cho thành viên trước, còn các khoản nợ và nghĩa vụ tài sản sẽ được xử lý sau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trước khi giải thể, pháp nhân phải thực hiện đầy đủ nghĩa vụ về tài sản. Tài sản được thanh toán theo thứ tự luật định, trước hết là chi phí giải thể và các khoản liên quan đến người lao động, sau đó là nghĩa vụ thuế và các khoản nợ khác. Chỉ phần còn lại sau khi thanh toán nghĩa vụ mới được xử lý theo điều lệ hoặc quy định pháp luật; phân chia trước cho thành viên sẽ xâm hại chủ nợ."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Khi quỹ xã hội hoặc quỹ từ thiện là pháp nhân phi thương mại giải thể, toàn bộ tài sản còn lại luôn được chia cho người sáng lập quỹ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Sau khi thanh toán chi phí giải thể và các nghĩa vụ tài sản, phần tài sản còn lại của quỹ xã hội, quỹ từ thiện không được chia cho sáng lập viên như lợi nhuận. Về nguyên tắc, tài sản được chuyển cho quỹ khác có cùng mục đích hoạt động. Nếu không có quỹ phù hợp hoặc pháp nhân bị giải thể do vi phạm điều cấm, trái đạo đức xã hội thì phần tài sản còn lại thuộc Nhà nước theo quy định."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Phá sản pháp nhân được thực hiện theo chính thủ tục giải thể tự nguyện trong BLDS 2015, không cần áp dụng pháp luật về phá sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 95 BLDS 2015 quy định việc phá sản pháp nhân được thực hiện theo pháp luật về phá sản. Phá sản gắn với tình trạng mất khả năng thanh toán và thủ tục tư pháp nhằm bảo vệ chủ nợ, người lao động cùng trật tự thanh toán. Giải thể và phá sản đều có thể dẫn đến chấm dứt pháp nhân nhưng căn cứ, thẩm quyền, thủ tục và hậu quả pháp lý không đồng nhất."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Trong hợp nhất pháp nhân, các pháp nhân bị hợp nhất chấm dứt tồn tại và toàn bộ quyền, nghĩa vụ được chuyển sang pháp nhân mới; còn trong sáp nhập, pháp nhân được sáp nhập chấm dứt nhưng pháp nhân nhận sáp nhập tiếp tục tồn tại.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hợp nhất tạo ra một pháp nhân mới từ hai hoặc nhiều pháp nhân và làm chấm dứt các pháp nhân cũ. Sáp nhập đưa một hoặc nhiều pháp nhân vào một pháp nhân đang tồn tại; chỉ pháp nhân bị sáp nhập chấm dứt, còn pháp nhân nhận sáp nhập kế thừa quyền và nghĩa vụ. Phân biệt này có ý nghĩa khi xác định chủ thể tiếp tục hợp đồng, tài sản, nợ và trách nhiệm."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Chia pháp nhân và tách pháp nhân đều làm pháp nhân ban đầu chấm dứt tồn tại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi chia pháp nhân, pháp nhân bị chia chấm dứt và quyền, nghĩa vụ được chuyển cho các pháp nhân mới theo phương án chia. Khi tách pháp nhân, pháp nhân bị tách vẫn tiếp tục tồn tại, đồng thời một hoặc nhiều pháp nhân mới được thành lập và nhận một phần quyền, nghĩa vụ. Đây là khác biệt cốt lõi về hậu quả đối với tư cách chủ thể của pháp nhân ban đầu."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Khi tài sản chung của hộ gia đình, tổ hợp tác hoặc tổ chức không có tư cách pháp nhân không đủ thực hiện nghĩa vụ chung, các thành viên không bao giờ phải dùng tài sản riêng để chịu trách nhiệm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 103 BLDS 2015 quy định nghĩa vụ chung trước hết được bảo đảm bằng tài sản chung. Nếu tài sản chung không đủ, các thành viên phải chịu trách nhiệm bằng tài sản riêng tương ứng với phần đóng góp của mình, trừ khi có thỏa thuận khác hoặc luật quy định khác. Cơ chế này phản ánh việc nhóm không có tư cách pháp nhân không có sự tách biệt trách nhiệm hoàn toàn như pháp nhân."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Mọi người có tên trong cùng một sổ hộ khẩu đều đương nhiên là thành viên có chung quyền sử dụng đất của hộ gia đình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc xác định thành viên có chung quyền sử dụng đất không chỉ căn cứ vào việc cùng đăng ký cư trú hoặc cùng có tên trong một giấy tờ hộ khẩu. Cần căn cứ pháp luật đất đai, quyết định giao đất, công nhận quyền sử dụng đất và nguồn gốc hình thành quyền. Người sống chung nhưng không cùng tạo lập hoặc không được xác lập quyền theo luật không đương nhiên trở thành đồng chủ thể của quyền sử dụng đất."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Khi Nhà nước tham gia hợp đồng dân sự, cơ quan đại diện Nhà nước có thể dùng quyền lực hành chính để đơn phương áp đặt nghĩa vụ mới cho bên còn lại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong quan hệ dân sự, Nhà nước và cơ quan đại diện tham gia với địa vị pháp lý bình đẳng như các chủ thể khác. Quyền, nghĩa vụ phải được xác lập theo thỏa thuận hoặc căn cứ pháp luật dân sự, không thể thay đổi bằng mệnh lệnh hành chính chỉ vì một bên là cơ quan công quyền. Cơ quan tham gia phải đúng thẩm quyền đại diện và chịu sự ràng buộc của giao dịch đã xác lập."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Vì là chủ thể đặc biệt của quan hệ pháp luật dân sự, Nhà nước được miễn mọi trách nhiệm bồi thường khi hoạt động của cơ quan công quyền gây thiệt hại cho cá nhân hoặc pháp nhân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tư cách đặc biệt của Nhà nước không đồng nghĩa với miễn trách nhiệm dân sự. Trong các trường hợp luật định, Nhà nước phải bồi thường thiệt hại do người thi hành công vụ hoặc cơ quan có thẩm quyền gây ra; khi tham gia quan hệ dân sự, Nhà nước cũng phải thực hiện nghĩa vụ và chịu hậu quả của việc vi phạm. Nguyên tắc này bảo đảm quyền, lợi ích hợp pháp của cá nhân, pháp nhân và duy trì sự bình đẳng trong quan hệ dân sự."
+  }
+]
